@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Assassin's Creed Valhalla</title>
+<style>
+ 
+  body {
+    width: 100%;
+    margin: 10px;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: url('valhala.jpeg') no-repeat center center/cover;
+  }
+  nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+  }
+  nav a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding-bottom: 5px;
+  }
+  nav a:hover::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 3px;
+    background: blue;
+    border-radius: 2px;
+  }
+  section {
+    max-width: 600px;
+    margin: 100px 20px;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 10px;
+  }
+  h1 {
+    font-weight: 700;
+    font-size: 2em;
+    margin-bottom: 15px;
+  }
+  p {
+    font-weight: 300;
+    line-height: 1.4em;
+  }
+
+  .round-img {width: 50px;
+    border-radius: 50%;
+  }
+  @media(min-width: 768px) {
+    h1 {
+      animation: fadeInMove 3s ease forwards;
+    }
+    @keyframes fadeInMove {
+      0% {opacity: 0; transform: translateX(-20px);}
+      100% {opacity: 1; transform: translateX(0);}
+    }
+  }
+  
+  @media(max-width: 767px) {
+    h1 {
+      animation: fadeInScale 3s ease forwards;
+    }
+    @keyframes fadeInScale {
+      0% {opacity: 0; transform: scale(0.8);}
+      100% {opacity: 1; transform: scale(1);}
+    }
+    
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <img src="logo.jpeg" width="50" class="round-img" alt="logo icon" />
+</nav>
+
+<section>
+  <h1>Assassin's<br>Creed<br>Valhalla</h1>
+  <h3>About The Game</h3>
+  <p>
+    Assassin’s Creed Valhalla is a massive 2020 action RPG where you play as Eivor, a Viking raider, leading your clan from Norway to establish a new home in Dark Ages England, getting involved in the ancient Assassin-Templar conflict while forging alliances and raiding, featuring open-world exploration, visceral combat, settlement building, and deeper RPG mechanics, alongside a modern-day framing story.
+  </p>
+</section>
+
+</body>
+</html>
